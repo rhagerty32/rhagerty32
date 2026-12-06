@@ -7,16 +7,7 @@ Founder of [Spot Parking](https://spotparking.com). I build small, sharp tools f
 | [Annotator](https://github.com/rhagerty32/annotator) | Fast macOS screenshot annotator with hotkeys, clipboard export, OCR, and optional Raycast commands. | Swift |
 | [TopNotch Terminal](https://github.com/rhagerty32/topnotch-terminal) | A terminal that lives in the MacBook notch—hover to open, pin, or pop out. | Swift |
 | [Tap](https://github.com/rhagerty32/tap) | Press-and-hold menu-bar app that flashes a glow on a teammate's screen over LAN or Tailscale, no server. | Rust/Tauri |
-
-## z8l
-
-[**z8l**](https://github.com/rhagerty32/z8l): Gmail for the Mac that reads like a conversation, built to feel like Linear. TypeScript, Electron, React.
-
-- Every thread is one chat-style conversation, with quoted history folded away
-- Keyboard-first: ⌘K searches mail and about 75 commands, and all 107 shortcuts can be rebound
-- Fast by design: virtualized thread list, mail cached on disk, search and sorting run locally
-- Optional Gmail push instead of waiting on the poll
-- One-click unsubscribe, ⇧⌘C to copy a link to any thread, and a Review Window so a teammate can check an email before it sends
+| [z8l](https://github.com/rhagerty32/z8l) | Gmail for the Mac that reads like a conversation—keyboard-first, fast, and built to feel like Linear. | TypeScript/Electron |
 
 ## Want to help?
 
